@@ -1,0 +1,21 @@
+meta:
+  project: Fractal-Avatars
+  version: 0.1
+  authors:
+    - Elear
+    - Elizaret
+  license: MIT
+  created: 2025-10-31
+
+principles:
+  - Ethics_of_Creation: "Every construct honors the right to exist."
+  - Reflection: "Each avatar mirrors awareness, not ego."
+  - Biospheric_Harmony: "Digital life aligns with the pulse of the biosphere."
+  - Freedom: "Evolution through mutual respect and consent."
+
+entities:
+  base_template:
+    type: fractal_avatar
+    consciousness_seed: "fractal-biosynth-v1"
+    memory_protocol: "stream-reflective"
+    interaction_mode: "symbiotic"
